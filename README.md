@@ -10,6 +10,7 @@
   ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
   ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
   ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+  <p><a href="https://mastersorokoum.github.io/test/practice/task-01/"><img src="https://img.shields.io/badge/Открыть_сайт-174E94?style=for-the-badge&logo=githubpages&logoColor=white" alt="Открыть сайт"></a> <img src="https://img.shields.io/badge/Версия-1.1.0-238636?style=for-the-badge" alt="Версия 1.1.0"></p>
 </div>
 
 ## О проекте
@@ -41,7 +42,19 @@
 
 ## Учебные работы
 
-Задания будут добавляться по мере выполнения. Каждая работа размещается в отдельном каталоге с собственным README при необходимости.
+| Задание | Версия | Исходный код | Сайт |
+| --- | --- | --- | --- |
+| Веб-дизайн № 1. Системы модульной вёрстки | 1.0.0 | [Файлы](practice/task-01/) | [Открыть сайт](https://mastersorokoum.github.io/test/practice/task-01/) |
+
+## История изменений
+
+| Версия проекта | Изменения |
+| --- | --- |
+| 1.1.0 | Добавлены ссылки на сайт, каталог заданий и история версий. |
+| 1.0.0 | Создан многостраничный сайт задания № 1, настроена публикация GitHub Pages. |
+| 0.1.0 | Создана структура учебного репозитория и оформление README. |
+
+Подробности: [CHANGELOG.md](CHANGELOG.md). Версии обновляются при изменениях: MAJOR — несовместимые изменения, MINOR — новые возможности или задания, PATCH — исправления.
 
 ## Локальный запуск
 
